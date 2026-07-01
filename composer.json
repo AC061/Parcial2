@@ -1,0 +1,17 @@
+{
+    "name": "administrator/parcial2",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Administrator\\Parcial2\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "AC061",
+            "email": "leo_acastro@outlook.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {}
+}

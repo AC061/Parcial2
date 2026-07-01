@@ -1,0 +1,81 @@
+:root {
+    --itech-primary: #2563eb;
+    --itech-secondary: #7c3aed;
+    --itech-bg: #eef2ff;
+    --itech-accent: #06b6d4;
+}
+
+body {
+    background: linear-gradient(180deg, var(--itech-bg) 0%, #f8fafc 100%);
+    min-height: 100vh;
+}
+
+.hero-header {
+    background: linear-gradient(135deg, var(--itech-primary), var(--itech-secondary));
+}
+
+.form-card,
+.info-panel {
+    border-radius: 1rem;
+}
+
+.area-check {
+    background: #fff;
+    border: 1px solid #dbeafe;
+    border-radius: 0.75rem;
+    padding: 0.65rem 0.85rem;
+}
+
+.areas-grid .form-check-input:checked + .form-check-label {
+    color: var(--itech-primary);
+    font-weight: 600;
+}
+
+.info-list li {
+    padding: 0.45rem 0;
+    border-bottom: 1px dashed #cbd5e1;
+}
+
+.info-list li:last-child {
+    border-bottom: none;
+}
+
+.site-footer {
+    background: #1e293b;
+    color: #e2e8f0;
+}
+
+.indicador {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.8);
+}
+
+.integridad-ok {
+    background-color: #22c55e;
+}
+
+.integridad-error {
+    background-color: #ef4444;
+}
+
+.table-primary {
+    --bs-table-bg: #dbeafe;
+    --bs-table-color: #1e3a8a;
+}
+
+.btn-primary {
+    background-color: var(--itech-primary);
+    border-color: var(--itech-primary);
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+.card-header {
+    color: #1e3a8a;
+}
